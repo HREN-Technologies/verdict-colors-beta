@@ -1,0 +1,50 @@
+name: Ошибка / Bug report
+description: Сообщите о проблеме в 1.0.0-beta / Report a problem in 1.0.0-beta
+title: '[Bug]: '
+body:
+  - type: markdown
+    attributes:
+      value: 'Пишите на русском или английском. Не публикуйте персональные данные, IP, токены, пароли и адреса частных серверов. / Russian and English welcome. Remove personal data, IPs, tokens, passwords and private server URLs.'
+  - type: input
+    id: version
+    attributes:
+      label: Версия плагина / Plugin version
+      placeholder: 1.0.0-beta
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Устройство и окружение / Device and environment
+      description: Модель устройства, ОС, версия Lampa; версия TorrServer, если используется. / Device model, OS, Lampa version; TorrServer version if used.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения / Steps to reproduce
+      placeholder: '1. Откройте… / Open…'
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемый результат / Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Фактический результат / Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Данные оценки / Verdict data
+      description: Битрейт, сиды, размер, длительность, замер скорости и цвет метки; без ссылок на раздачи. / Bitrate, seeds, size, runtime, measured speed and badge colour; no torrent links.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Скриншот или журнал без личных данных / Sanitized screenshot or log
+      description: Необязательно. Проверьте вложения перед отправкой. / Optional. Review attachments before submitting.

@@ -1,0 +1,28 @@
+name: Предложение / Feature request
+description: Предложите улучшение Verdict Colors / Suggest an improvement
+title: '[Feature]: '
+body:
+  - type: markdown
+    attributes:
+      value: 'Пишите на русском или английском. Не публикуйте личные данные или секреты. / Russian and English welcome. Do not share personal data or secrets.'
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу нужно решить? / What problem should this solve?
+      description: Опишите ситуацию пользователя. / Describe the user scenario.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Предлагаемое улучшение / Proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы / Alternatives
+  - type: textarea
+    id: environment
+    attributes:
+      label: Устройство и дополнительный контекст / Device and additional context
